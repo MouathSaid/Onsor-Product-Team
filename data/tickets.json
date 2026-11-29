@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T11:03:07.495933Z",
+  "fetchedAt": "2026-11-29T19:16:22.946930Z",
   "issues": {
     "nodes": [
       {
@@ -5734,6 +5734,74 @@
           "comment": {
             "comments": [],
             "self": "https://onsor.atlassian.net/rest/api/3/issue/25695/comment",
+            "maxResults": 0,
+            "total": 0,
+            "startAt": 0
+          },
+          "assignee": null,
+          "status": {
+            "self": "https://onsor.atlassian.net/rest/api/3/status/10473",
+            "description": "",
+            "iconUrl": "https://onsor.atlassian.net/",
+            "name": "New Ticket Request",
+            "id": "10473",
+            "statusCategory": {
+              "self": "https://onsor.atlassian.net/rest/api/3/statuscategory/2",
+              "id": 2,
+              "key": "new",
+              "colorName": "blue-gray",
+              "name": "To Do"
+            }
+          }
+        }
+      },
+      {
+        "id": "25978",
+        "key": "PPIER-33",
+        "webUrl": "https://onsor.atlassian.net/browse/PPIER-33",
+        "fields": {
+          "customfield_12091": null,
+          "summary": "T1420i | FD #20508 \u2013 Bank Muscat: Onsor chargers not compatible with bank power/electricity \u2013 replace remaining 99 chargers",
+          "customfield_12095": null,
+          "customfield_12094": {
+            "self": "https://onsor.atlassian.net/rest/api/3/customFieldOption/14059",
+            "value": "Hardware issue",
+            "id": "14059"
+          },
+          "created": "2026-11-29T16:26:57.175+0400",
+          "customfield_12077": "20508",
+          "customfield_12076": "N/A",
+          "reporter": {
+            "self": "https://onsor.atlassian.net/rest/api/3/user?accountId=6128b16d0952180069024121",
+            "accountId": "6128b16d0952180069024121",
+            "avatarUrls": {
+              "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/6128b16d0952180069024121/ed6be9e8-43a5-4a06-95eb-d7229fc599b3/48",
+              "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/6128b16d0952180069024121/ed6be9e8-43a5-4a06-95eb-d7229fc599b3/24",
+              "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/6128b16d0952180069024121/ed6be9e8-43a5-4a06-95eb-d7229fc599b3/16",
+              "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/6128b16d0952180069024121/ed6be9e8-43a5-4a06-95eb-d7229fc599b3/32"
+            },
+            "displayName": "Ayman AL Amri",
+            "active": true,
+            "timeZone": "Asia/Dubai",
+            "accountType": "atlassian"
+          },
+          "customfield_12079": "Bank Muscat reports Onsor chargers are not suitable with the bank's power & electricity; requests replacing the remaining 99 chargers from the first batch. Customer was promised new-model replacement chargers once available.",
+          "customfield_12078": {
+            "self": "https://onsor.atlassian.net/rest/api/3/customFieldOption/14011",
+            "value": "In Warranty",
+            "id": "14011"
+          },
+          "customfield_10772": null,
+          "customfield_10773": null,
+          "customfield_10767": {
+            "self": "https://onsor.atlassian.net/rest/api/3/customFieldOption/11675",
+            "value": "T1420i",
+            "id": "11675",
+            "color": "PURPLE_DARKER"
+          },
+          "comment": {
+            "comments": [],
+            "self": "https://onsor.atlassian.net/rest/api/3/issue/25978/comment",
             "maxResults": 0,
             "total": 0,
             "startAt": 0
