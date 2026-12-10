@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T03:08:03.740979Z",
+  "fetchedAt": "2026-12-10T18:18:37.047092Z",
   "issues": {
     "nodes": [
       {
@@ -5740,17 +5740,17 @@
           },
           "assignee": null,
           "status": {
-            "self": "https://onsor.atlassian.net/rest/api/3/status/10473",
+            "self": "https://onsor.atlassian.net/rest/api/3/status/10481",
             "description": "",
             "iconUrl": "https://onsor.atlassian.net/",
-            "name": "New Ticket Request",
-            "id": "10473",
+            "name": "Closure & Reporting",
+            "id": "10481",
             "statusCategory": {
-              "self": "https://onsor.atlassian.net/rest/api/3/statuscategory/2",
-              "id": 2,
-              "key": "new",
-              "colorName": "blue-gray",
-              "name": "To Do"
+              "self": "https://onsor.atlassian.net/rest/api/3/statuscategory/3",
+              "id": 3,
+              "key": "done",
+              "colorName": "green",
+              "name": "Done"
             }
           }
         }
