@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T03:39:26.069757Z",
+  "fetchedAt": "2026-12-16T14:54:35.635239Z",
   "issues": {
     "nodes": [
       {
@@ -4351,11 +4351,11 @@
           },
           "assignee": null,
           "status": {
-            "self": "https://onsor.atlassian.net/rest/api/3/status/10478",
+            "self": "https://onsor.atlassian.net/rest/api/3/status/10479",
             "description": "",
             "iconUrl": "https://onsor.atlassian.net/",
-            "name": "Solution Implementation",
-            "id": "10478",
+            "name": "Solution Verification",
+            "id": "10479",
             "statusCategory": {
               "self": "https://onsor.atlassian.net/rest/api/3/statuscategory/4",
               "id": 4,
@@ -4619,11 +4619,11 @@
           },
           "assignee": null,
           "status": {
-            "self": "https://onsor.atlassian.net/rest/api/3/status/10478",
+            "self": "https://onsor.atlassian.net/rest/api/3/status/10479",
             "description": "",
             "iconUrl": "https://onsor.atlassian.net/",
-            "name": "Solution Implementation",
-            "id": "10478",
+            "name": "Solution Verification",
+            "id": "10479",
             "statusCategory": {
               "self": "https://onsor.atlassian.net/rest/api/3/statuscategory/4",
               "id": 4,
@@ -4942,11 +4942,11 @@
           },
           "assignee": null,
           "status": {
-            "self": "https://onsor.atlassian.net/rest/api/3/status/10478",
+            "self": "https://onsor.atlassian.net/rest/api/3/status/10479",
             "description": "",
             "iconUrl": "https://onsor.atlassian.net/",
-            "name": "Solution Implementation",
-            "id": "10478",
+            "name": "Solution Verification",
+            "id": "10479",
             "statusCategory": {
               "self": "https://onsor.atlassian.net/rest/api/3/statuscategory/4",
               "id": 4,
@@ -5295,11 +5295,11 @@
           },
           "assignee": null,
           "status": {
-            "self": "https://onsor.atlassian.net/rest/api/3/status/10475",
+            "self": "https://onsor.atlassian.net/rest/api/3/status/10478",
             "description": "",
             "iconUrl": "https://onsor.atlassian.net/",
-            "name": "Investigation",
-            "id": "10475",
+            "name": "Solution Implementation",
+            "id": "10478",
             "statusCategory": {
               "self": "https://onsor.atlassian.net/rest/api/3/statuscategory/4",
               "id": 4,
@@ -5597,11 +5597,11 @@
           },
           "assignee": null,
           "status": {
-            "self": "https://onsor.atlassian.net/rest/api/3/status/10478",
+            "self": "https://onsor.atlassian.net/rest/api/3/status/10479",
             "description": "",
             "iconUrl": "https://onsor.atlassian.net/",
-            "name": "Solution Implementation",
-            "id": "10478",
+            "name": "Solution Verification",
+            "id": "10479",
             "statusCategory": {
               "self": "https://onsor.atlassian.net/rest/api/3/statuscategory/4",
               "id": 4,
@@ -5666,11 +5666,11 @@
           },
           "assignee": null,
           "status": {
-            "self": "https://onsor.atlassian.net/rest/api/3/status/10474",
+            "self": "https://onsor.atlassian.net/rest/api/3/status/10477",
             "description": "",
             "iconUrl": "https://onsor.atlassian.net/",
-            "name": "L3 Triage",
-            "id": "10474",
+            "name": "RCA",
+            "id": "10477",
             "statusCategory": {
               "self": "https://onsor.atlassian.net/rest/api/3/statuscategory/4",
               "id": 4,
